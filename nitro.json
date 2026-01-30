@@ -1,0 +1,17 @@
+{
+  "cxxNamespace": ["math"],
+  "ios": {
+    "iosModuleName": "Math"
+  },
+  "android": {
+    "androidNamespace": ["math"],
+    "androidCxxLibName": "math"
+  },
+  "autolinking": {
+    "Math": {
+      "swift": "Math",
+      "kotlin": "Math"
+    }
+  },
+  "ignorePaths": ["node_modules"]
+}
