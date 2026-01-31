@@ -1,9 +1,20 @@
-import { NitroModules } from 'react-native-nitro-modules';
-import type { Math } from './Math.nitro';
+import { NitroModules, getHostComponent } from 'react-native-nitro-modules';
+import type { AudioVisualizer, AudioVisualizerViewProps } from './AudioVisualizer.nitro';
 
-const MathHybridObject =
-  NitroModules.createHybridObject<Math>('Math');
+export const AudioVisualizerModule = NitroModules.createHybridObject<AudioVisualizer>('AudioVisualizer');
 
-export function multiply(a: number, b: number): number {
-  return MathHybridObject.multiply(a, b);
-}
+export const NativeAudioVisualizerView = getHostComponent<AudioVisualizerViewProps, {}>(
+    'AudioVisualizerView',
+    () => ({
+        uiViewClassName: 'AudioVisualizerView',
+        bubblingEventTypes: {},
+        directEventTypes: {},
+        validAttributes: {
+            type: true as any,
+            color: true as any,
+            isRecording: true as any,
+        },
+    })
+);
+
+export * from './AudioVisualizer.nitro';

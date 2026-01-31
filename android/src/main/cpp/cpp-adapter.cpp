@@ -1,6 +1,6 @@
 #include <jni.h>
-#include "mathOnLoad.hpp"
+#include "audioOnLoad.hpp"
 
 JNIEXPORT jint JNICALL JNI_OnLoad(JavaVM* vm, void*) {
-  return margelo::nitro::math::initialize(vm);
+  return margelo::nitro::audio::initialize(vm);
 }

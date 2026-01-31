@@ -1,17 +1,27 @@
 {
-  "cxxNamespace": ["math"],
+  "cxxNamespace": [
+    "audio"
+  ],
   "ios": {
-    "iosModuleName": "Math"
+    "iosModuleName": "AudioVisualizer"
   },
   "android": {
-    "androidNamespace": ["math"],
-    "androidCxxLibName": "math"
+    "androidNamespace": [
+      "audio"
+    ],
+    "androidCxxLibName": "audio"
   },
   "autolinking": {
-    "Math": {
-      "swift": "Math",
-      "kotlin": "Math"
+    "AudioVisualizer": {
+      "swift": "AudioVisualizer",
+      "kotlin": "AudioVisualizer"
+    },
+    "AudioVisualizerView": {
+      "swift": "AudioVisualizerView",
+      "kotlin": "AudioVisualizerView"
     }
   },
-  "ignorePaths": ["node_modules"]
+  "ignorePaths": [
+    "node_modules"
+  ]
 }

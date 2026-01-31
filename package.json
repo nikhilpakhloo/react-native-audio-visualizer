@@ -1,7 +1,7 @@
 {
-  "name": "react-native-math",
+  "name": "react-native-nitro-audio",
   "version": "0.1.0",
-  "description": "math",
+  "description": "A high-performance, synchronous audio visualizer module for React Native using Nitro.",
   "main": "./lib/module/index.js",
   "types": "./lib/typescript/src/index.d.ts",
   "exports": {
