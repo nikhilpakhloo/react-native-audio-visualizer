@@ -1,4 +1,4 @@
-package math.example
+package com.audiovisualizerexample
 
 import android.app.Application
 import com.facebook.react.PackageList
