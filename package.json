@@ -34,7 +34,7 @@
     "!**/.*"
   ],
   "scripts": {
-    "example": "yarn workspace react-native-math-example",
+    "example": "yarn workspace react-native-audio-visualizer-example",
     "clean": "del-cli android/build example/android/build example/android/app/build example/ios/build lib",
     "prepare": "bob build",
     "nitrogen": "nitrogen",
@@ -50,14 +50,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/nikhilpakhloo/react-native-math.git"
+    "url": "git+https://github.com/nikhilpakhloo/react-native-audio-visualizer.git"
   },
   "author": "Nikhil Pakhloo <nikhilpakhloo@gmail.com> (https://github.com/nikhilpakhloo)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/nikhilpakhloo/react-native-math/issues"
+    "url": "https://github.com/nikhilpakhloo/react-native-audio-visualizer/issues"
   },
-  "homepage": "https://github.com/nikhilpakhloo/react-native-math#readme",
+  "homepage": "https://github.com/nikhilpakhloo/react-native-audio-visualizer#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },

@@ -10070,6 +10070,30 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-native-audio-visualizer-example@workspace:example":
+  version: 0.0.0-use.local
+  resolution: "react-native-audio-visualizer-example@workspace:example"
+  dependencies:
+    "@babel/core": "npm:^7.25.2"
+    "@babel/preset-env": "npm:^7.25.3"
+    "@babel/runtime": "npm:^7.25.0"
+    "@react-native-community/cli": "npm:20.0.0"
+    "@react-native-community/cli-platform-android": "npm:20.0.0"
+    "@react-native-community/cli-platform-ios": "npm:20.0.0"
+    "@react-native/babel-preset": "npm:0.83.0"
+    "@react-native/metro-config": "npm:0.83.0"
+    "@react-native/typescript-config": "npm:0.83.0"
+    "@types/react": "npm:^19.2.0"
+    react: "npm:19.2.0"
+    react-native: "npm:0.83.0"
+    react-native-builder-bob: "npm:^0.40.13"
+    react-native-monorepo-config: "npm:^0.3.1"
+    react-native-nitro-audio: "npm:*"
+    react-native-nitro-modules: "npm:^0.33.2"
+    react-native-safe-area-context: "npm:^5.6.2"
+  languageName: unknown
+  linkType: soft
+
 "react-native-builder-bob@npm:^0.40.13":
   version: 0.40.17
   resolution: "react-native-builder-bob@npm:0.40.17"
@@ -10101,30 +10125,6 @@ __metadata:
   checksum: 10c0/b3bb6f907a181ea0473cbf68cbc9f594eb5f2adc885011f4d29c961258d5f123494c28565881c0190f9f1a297b11aad7a1238742dd88345b0390e4343d9c2c11
   languageName: node
   linkType: hard
-
-"react-native-math-example@workspace:example":
-  version: 0.0.0-use.local
-  resolution: "react-native-math-example@workspace:example"
-  dependencies:
-    "@babel/core": "npm:^7.25.2"
-    "@babel/preset-env": "npm:^7.25.3"
-    "@babel/runtime": "npm:^7.25.0"
-    "@react-native-community/cli": "npm:20.0.0"
-    "@react-native-community/cli-platform-android": "npm:20.0.0"
-    "@react-native-community/cli-platform-ios": "npm:20.0.0"
-    "@react-native/babel-preset": "npm:0.83.0"
-    "@react-native/metro-config": "npm:0.83.0"
-    "@react-native/typescript-config": "npm:0.83.0"
-    "@types/react": "npm:^19.2.0"
-    react: "npm:19.2.0"
-    react-native: "npm:0.83.0"
-    react-native-builder-bob: "npm:^0.40.13"
-    react-native-monorepo-config: "npm:^0.3.1"
-    react-native-nitro-audio: "npm:*"
-    react-native-nitro-modules: "npm:^0.33.2"
-    react-native-safe-area-context: "npm:^5.6.2"
-  languageName: unknown
-  linkType: soft
 
 "react-native-monorepo-config@npm:^0.3.1":
   version: 0.3.2
